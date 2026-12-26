@@ -1,0 +1,25 @@
+[manifest]
+version = "1.0.0"
+priority = 35
+
+[publish]
+repository = "nagareseishin/BuffGermanSide"
+asset = "BuffGermanSide.zip"
+summary = "1:1 CBT skill for Americans and their German equivalents"
+image = "preview.png"
+
+[[patches]]
+[patches.module]
+id = "buff_german_side:module"
+source = "balance.lua"
+name = "includes/buff_german_side"
+before = "main.lua"
+
+[[patches]]
+[patches.copy]
+id = "buff_german_side:load"
+target = "main.lua"
+position = "append"
+payload = '''
+require("includes/buff_german_side")
+'''

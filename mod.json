@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "id": "buff_german_side",
+  "name": "Buff German Side",
+  "version": "1.0.0",
+  "game_version": ">=1.0",
+  "min_qm": "3.2.0",
+  "authors": ["Buff German Side project"],
+  "description": "Give German Side recruits US-equivalent combat skill while retaining their own equipment, health, morale and abilities.",
+  "load_priority": 35,
+  "relationships": {"requires":{"german-side":">=0.23.5"},"load_after":["german-side"]},
+  "coop": "both",
+  "entry_patch": "qm.toml"
+}
