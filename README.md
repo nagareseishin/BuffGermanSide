@@ -1,3 +1,6 @@
+# NOTICE
+This mod was originally made for the GermanSide mod available in Quartermaster, but it can extend out to vanilla with no problem. It has also expanded to cover the combat skill of both sides, adjustable to how the player wants in the modoptions, ie. Schutzen are 1:1 with your equivalent guys, Ostfront Veterans are +5 CBT than your guys, and Recruits are like the old CBT numbers where a Wehrmacht soldier is about 10-15 CBT skill compared to your rifleman's 20-40. Americans can also have their skills adjusted, but their recruit equivalent gets -5 CBT from their base. The panic chance is also adjustable and you can turn on the ability for German troops to panic and their chance to panic as well in GermanSide, which was balanced around Germans not ever retreating in classic and campaign. It doesn't affect trench mode.
+
 # Buff German Side 1.0.0
 
 Enable German Side 0.23.5 or later, then this ZIP in QuarterMaster 3.2.0 or later. Start a fresh German Classic battle or recruit replacements in a German campaign. The add-on changes starting CBT only. It preserves equipment, health, morale, squad cost, specialist effects, promotions and enemy progression. Existing veterans keep their skill. German Side's own descriptions may still refer to older values.
